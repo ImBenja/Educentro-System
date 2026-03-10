@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ButtonType?>
+<?import javafx.scene.control.DialogPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<DialogPane prefHeight="250.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.app.controller.dialogs.ErrorDialogController">
+  <header>
+    <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-padding: 15; -fx-background-color: #FFEBEE;">
+      <children>
+        <ImageView fitHeight="48.0" fitWidth="48.0">
+          <image>
+            <Image url="@../images/icons/error.png" />
+          </image>
+        </ImageView>
+        <Label style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #D32F2F;" text="Error" />
+      </children>
+    </HBox>
+  </header>
+  <content>
+    <VBox alignment="CENTER" spacing="20.0" style="-fx-padding: 20;">
+      <children>
+        <Label style="-fx-font-size: 14; -fx-font-weight: bold;" text="Ha ocurrido un error" textFill="#D32F2F" />
+        <Label style="-fx-font-size: 14;" text="No se pudo completar la operación solicitada" wrapText="true" />
+        <Label fx:id="lblError" style="-fx-text-fill: #666666;" text="Código: ERR-001" wrapText="true" />
+      </children>
+    </VBox>
+  </content>
+  <buttonTypes>
+    <ButtonType fx:constant="CLOSE" />
+    <ButtonType text="Reportar" />
+  </buttonTypes>
+</DialogPane>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1080.0" spacing="50.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="TOP_CENTER" prefHeight="89.0" prefWidth="1080.0" spacing="10.0">
+         <children>
+            <AnchorPane prefHeight="80.0" prefWidth="180.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <VBox layoutX="15.0" layoutY="15.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666;" text="Total Alumnos">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="122">
+                           <font>
+                              <Font size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="126.0" layoutY="41.0">
+                     <image>
+                        <Image url="@images/icons/students.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="80.0" prefWidth="180.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <VBox layoutX="15.0" layoutY="15.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666;" text="Cursos Activos">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="25">
+                           <font>
+                              <Font size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="133.0" layoutY="41.0">
+                     <image>
+                        <Image url="@images/icons/courses.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="89.0" prefWidth="203.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <VBox layoutX="15.0" layoutY="15.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666;" text="Total en el Mes">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="\$1.643.245,25">
+                           <font>
+                              <Font size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="160.0" layoutY="47.0">
+                     <image>
+                        <Image url="@images/icons/income.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="80.0" prefWidth="180.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <VBox layoutX="15.0" layoutY="15.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666;" text="Pagos Pendientes">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #CF3434;" text="12">
+                           <font>
+                              <Font size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="134.0" layoutY="47.0">
+                     <image>
+                        <Image url="@images/icons/pending.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="80.0" prefWidth="189.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <VBox layoutX="15.0" layoutY="15.0">
+                     <children>
+                        <Label style="-fx-text-fill: #666666;" text="Empleados Conectados">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #CF3434;" text="12">
+                           <font>
+                              <Font size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="155.0" layoutY="41.0">
+                     <image>
+                        <Image url="@images/icons/teachers.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+         </children>
+      </HBox>
+      <HBox prefHeight="209.0" prefWidth="1080.0" spacing="10.0">
+         <children>
+            <AnchorPane prefHeight="230.0" prefWidth="381.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <Label layoutX="15.0" layoutY="15.0" style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="Rendimiento Académico">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <BarChart layoutX="15.0" layoutY="50.0" prefHeight="180.0" prefWidth="344.0">
+                     <xAxis>
+                        <CategoryAxis side="BOTTOM" />
+                     </xAxis>
+                     <yAxis>
+                        <NumberAxis side="LEFT" />
+                     </yAxis>
+                  </BarChart>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="230.0" prefWidth="376.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <Label layoutX="15.0" layoutY="15.0" style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="Total en el Dia">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <BarChart layoutX="12.0" layoutY="40.0" prefHeight="187.0" prefWidth="356.0">
+                    <xAxis>
+                      <CategoryAxis side="BOTTOM" />
+                    </xAxis>
+                    <yAxis>
+                      <NumberAxis side="LEFT" />
+                    </yAxis>
+                  </BarChart>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="250.0" prefWidth="276.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+               <children>
+                  <Label layoutX="15.0" layoutY="15.0" style="-fx-font-weight: bold; -fx-text-fill: #2C145E;" text="Actividades Recientes">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <VBox layoutX="15.0" layoutY="50.0" spacing="15.0">
+                     <children>
+                        <HBox spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="20.0" fitWidth="20.0">
+                                 <image>
+                                    <Image url="@images/icons/check.png" />
+                                 </image>
+                              </ImageView>
+                              <Label text="María García se inscribió en Matemáticas" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="20.0" fitWidth="20.0">
+                                 <image>
+                                    <Image url="@images/icons/check.png" />
+                                 </image>
+                              </ImageView>
+                              <Label text="Pago recibido de Juan Pérez - \$2,500" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="20.0" fitWidth="20.0">
+                                 <image>
+                                    <Image url="@images/icons/check.png" />
+                                 </image>
+                              </ImageView>
+                              <Label text="Nuevo curso: Programación Java" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="20.0" fitWidth="20.0">
+                                 <image>
+                                    <Image url="@images/icons/alert.png" />
+                                 </image>
+                              </ImageView>
+                              <Label text="3 pagos vencidos - Revisar" textFill="#ff6b6b" wrapText="true" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <Hyperlink fx:id="linkVerActividades" layoutX="15.0" layoutY="193.0" prefHeight="23.0" prefWidth="80.0" text="Ver todas" />
+               </children>
+            </AnchorPane>
+         </children>
+         <padding>
+            <Insets left="10.0" />
+         </padding>
+      </HBox>
+      <TableView prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn prefWidth="75.0" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+   </children>
+</VBox>

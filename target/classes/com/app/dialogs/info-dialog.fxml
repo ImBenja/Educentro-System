@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ButtonType?>
+<?import javafx.scene.control.DialogPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<DialogPane prefHeight="250.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.app.controller.dialogs.InfoDialogController">
+  <header>
+    <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-padding: 15;">
+      <children>
+        <ImageView fitHeight="48.0" fitWidth="48.0">
+          <image>
+            <Image url="@../images/icons/info.png" />
+          </image>
+        </ImageView>
+        <Label style="-fx-font-size: 18; -fx-font-weight: bold;" text="Información" />
+      </children>
+    </HBox>
+  </header>
+  <content>
+    <VBox alignment="CENTER" spacing="20.0" style="-fx-padding: 20;">
+      <children>
+        <Label fx:id="lblMessage" style="-fx-font-size: 14;" text="Mensaje informativo aquí" wrapText="true" />
+        <Label fx:id="lblDetalles" style="-fx-text-fill: #666666;" text="Detalles adicionales si es necesario" wrapText="true" />
+      </children>
+    </VBox>
+  </content>
+  <buttonTypes>
+    <ButtonType fx:constant="OK" />
+  </buttonTypes>
+</DialogPane>
